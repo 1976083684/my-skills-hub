@@ -1,0 +1,33 @@
+{
+  "document_types": {
+    "case": {
+      "label": "案例",
+      "template": "templates/case-template.md"
+    },
+    "knowledge": {
+      "label": "知识",
+      "template": "templates/knowledge-template.md"
+    },
+    "template": {
+      "label": "模板",
+      "template": "templates/template-template.md"
+    },
+    "prd": {
+      "label": "产品PRD",
+      "template": "templates/prd-template.md"
+    },
+    "tech_design": {
+      "label": "技术方案",
+      "template": "templates/tech-design-template.md"
+    },
+    "sop": {
+      "label": "标准作业流程（SOP）",
+      "template": "templates/sop-template.md"
+    }
+  },
+  "green_direct_types": [
+    "case",
+    "knowledge",
+    "template"
+  ]
+}

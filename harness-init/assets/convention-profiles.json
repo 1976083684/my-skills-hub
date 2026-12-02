@@ -1,0 +1,23 @@
+{
+  "profiles": {
+    "java": {
+      "build_files": [
+        "pom.xml",
+        "build.gradle",
+        "build.gradle.kts"
+      ],
+      "source_globs": [
+        "src/**/*.java",
+        "*/src/**/*.java"
+      ],
+      "conventions": {
+        "docs/ai/conventions/java-conventions.md": "assets/project-docs/docs/ai/conventions/java-conventions.md",
+        "docs/ai/conventions/database-conventions.md": "assets/project-docs/docs/ai/conventions/database-conventions.md"
+      },
+      "content_patterns": {
+        "build.gradle": "\\bjava(?:-library)?\\b",
+        "build.gradle.kts": "\\bjava(?:-library)?\\b"
+      }
+    }
+  }
+}

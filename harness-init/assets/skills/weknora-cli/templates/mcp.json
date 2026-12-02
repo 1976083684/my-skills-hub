@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "weknora": {
+      "type": "http",
+      "url": "https://brainhub.hmglog.com/mcp/<endpoint_id>",
+      "headers": {
+        "X-API-Key": "${WEKNORA_API_KEY}"
+      }
+    }
+  }
+}

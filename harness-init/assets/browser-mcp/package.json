@@ -1,0 +1,12 @@
+{
+  "name": "harness-browser-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pinned Playwright MCP runtime for Harness browser tests",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@playwright/mcp": "0.0.85"
+  }
+}
